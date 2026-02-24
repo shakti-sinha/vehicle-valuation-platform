@@ -1,0 +1,22 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Environment files (can contain secrets)
+.env
+
+# Mac system files
+.DS_Store
+
+# Logs
+*.log
+storage/logs/*.jsonl
+
+# Editor folders
+.vscode/
+.idea/
