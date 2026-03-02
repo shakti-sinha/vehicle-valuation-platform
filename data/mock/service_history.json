@@ -1,0 +1,47 @@
+[
+  {
+    "vehicle_identification_number": "1FTYE1Y89NWX12345",
+    "record_count": 8,
+    "last_service_days_ago": 35,
+    "open_recalls": 0,
+    "major_repairs_last_12_months": 0,
+    "maintenance_compliance_score": 9,
+    "notes": "Consistent preventive maintenance records found."
+  },
+  {
+    "vehicle_identification_number": "1FTYE1Y89NWX22222",
+    "record_count": 6,
+    "last_service_days_ago": 48,
+    "open_recalls": 0,
+    "major_repairs_last_12_months": 1,
+    "maintenance_compliance_score": 8,
+    "notes": "Mostly complete service records; one major repair completed."
+  },
+  {
+    "vehicle_identification_number": "1FTBR1C8XNKA33333",
+    "record_count": 7,
+    "last_service_days_ago": 22,
+    "open_recalls": 0,
+    "major_repairs_last_12_months": 0,
+    "maintenance_compliance_score": 9,
+    "notes": "Passenger van maintained on schedule."
+  },
+  {
+    "vehicle_identification_number": "1FTEW1EPXNFA44444",
+    "record_count": 5,
+    "last_service_days_ago": 60,
+    "open_recalls": 0,
+    "major_repairs_last_12_months": 1,
+    "maintenance_compliance_score": 7,
+    "notes": "Good maintenance records with one repair event."
+  },
+  {
+    "vehicle_identification_number": "1GCWGAFP5M1555555",
+    "record_count": 3,
+    "last_service_days_ago": 140,
+    "open_recalls": 1,
+    "major_repairs_last_12_months": 2,
+    "maintenance_compliance_score": 4,
+    "notes": "Gaps in service records and one open recall."
+  }
+]

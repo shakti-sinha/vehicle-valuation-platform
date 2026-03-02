@@ -1,0 +1,67 @@
+[
+  {
+    "vehicle_identification_number": "1FTYE1Y89NWX12345",
+    "year": 2022,
+    "make": "Ford",
+    "model": "Transit",
+    "trim": "Cargo Van",
+    "mileage": 78000,
+    "region": "Ontario",
+    "condition_score": 7,
+    "condition_notes": "Minor body wear and tire wear.",
+    "estimated_preparation_cost": 850,
+    "desired_sale_timeframe_days": 20
+  },
+  {
+    "vehicle_identification_number": "1FTYE1Y89NWX22222",
+    "year": 2021,
+    "make": "Ford",
+    "model": "Transit",
+    "trim": "Cargo Van",
+    "mileage": 91000,
+    "region": "Ontario",
+    "condition_score": 6,
+    "condition_notes": "Moderate wear from fleet use.",
+    "estimated_preparation_cost": 1200,
+    "desired_sale_timeframe_days": 15
+  },
+  {
+    "vehicle_identification_number": "1FTBR1C8XNKA33333",
+    "year": 2022,
+    "make": "Ford",
+    "model": "Transit",
+    "trim": "Passenger Van",
+    "mileage": 74000,
+    "region": "Ontario",
+    "condition_score": 8,
+    "condition_notes": "Clean cabin, light exterior wear.",
+    "estimated_preparation_cost": 600,
+    "desired_sale_timeframe_days": 10
+  },
+  {
+    "vehicle_identification_number": "1FTEW1EPXNFA44444",
+    "year": 2022,
+    "make": "Ford",
+    "model": "F-150",
+    "trim": "XLT",
+    "mileage": 58000,
+    "region": "Ontario",
+    "condition_score": 8,
+    "condition_notes": "Good condition, minor scratches.",
+    "estimated_preparation_cost": 500,
+    "desired_sale_timeframe_days": 12
+  },
+  {
+    "vehicle_identification_number": "1GCWGAFP5M1555555",
+    "year": 2021,
+    "make": "Chevrolet",
+    "model": "Express",
+    "trim": "Cargo Van",
+    "mileage": 93000,
+    "region": "Ontario",
+    "condition_score": 5,
+    "condition_notes": "Fleet wear and interior usage marks.",
+    "estimated_preparation_cost": 1400,
+    "desired_sale_timeframe_days": 18
+  }
+]
